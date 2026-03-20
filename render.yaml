@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: workbuddy-relay
+    runtime: python
+    plan: free
+    buildCommand: echo "No build needed"
+    startCommand: python3 relay_server.py
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: PYTHON_VERSION
+        value: 3.9.18
