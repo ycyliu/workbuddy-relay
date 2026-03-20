@@ -26,7 +26,7 @@ import re
 import uuid
 from urllib.parse import urlparse, parse_qs
 
-PORT = int(os.environ.get('PORT', 10000))  # Render 默认用 10000
+PORT = int(os.environ.get('PORT', 7860))  # HuggingFace Spaces 默认用 7860
 
 # ═══════════════════════════════════════════
 #  房间管理
